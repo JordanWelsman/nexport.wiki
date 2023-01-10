@@ -10,6 +10,7 @@ nexport was mostly developed privately, so it didn't have a well-documented hist
 - [`0.2.1` (01.04.2023)](#021-01042023)
 - [`0.2.2` (01.08.2023)](#022-01082023)
 - [`0.3.0` (tbc)](#030-tbc)
+- [`0.4.0` (tbc)](#040-tbc)
 
 ## `0.0.0` (10.13.2022)
 
@@ -69,6 +70,16 @@ nexport was mostly developed privately, so it didn't have a well-documented hist
   - Removed access :no_entry: to functions that should only be used by internal functions
 
 ## `0.3.0` (tbc)
+
+- Implemented trained parameter calculator
+  - Usable with `nexport.calculate_params()`
+- Implemented model information class
+  - Implemented layer count function
+    - Usable with `model_info = nexport.ModelInfo(model)`, `model_info.layer_count`
+  - Implemented neuron count function
+    - Usable with `model_info = nexport.ModelInfo(model)`, `model_info.neuron_count(<layer_number>)`
+
+## `0.4.0` (tbc)
 
 - Export function implemented
   - Keras :red_square: :point_right: `.txt`
