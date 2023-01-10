@@ -1,5 +1,16 @@
 nexport was mostly developed privately, so it didn't have a well-documented history of feature releases until it was officially released with its license.
 
+## Table of Contents
+- [`0.0.0` (10.13.2022)](#000-10132022)
+- [`0.0.1` (10.15.2022)](#001-10152022)
+- [`0.1.0` (10.27.2022)](#010-10272022)
+- [`0.1.1` (11.02.2022)](#011-11022022)
+- [`0.1.2` (11.16.2022)](#012-11162022)
+- [`0.2.0` (12.23.2022)](#020-12232022)
+- [`0.2.1` (01.04.2023)](#021-01042023)
+- [`0.2.2` (01.08.2023)](#022-01082023)
+- [`0.3.0` (tbc)](#030-tbc)
+
 ## `0.0.0` (10.13.2022)
 
 - Project started
