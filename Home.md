@@ -4,14 +4,15 @@ _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit o
 
 ## Quick links
 
-- [Latest release]()
-- [Version history]()
+- [Latest release](Version-History#022-01082023)
+- [Version history](Version-History)
 - [Quick-start guide]()
 
 ## Functionality
 
 ### Utilities
 
-- [`calculate_params()`]()
-- [`export()`]()
-- [`import()`]()
+- [`calculate_params()`](Module-Functionality#calculate_params)
+- [`export_to_file()`](Module-Functionality#export_to_file)
+- [`export_to_json()`](Module-Functionality#export_to_json)
+- [`import_from_file()`](Module-Functionality#import_from_file)
