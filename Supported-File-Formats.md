@@ -41,6 +41,17 @@
   </tr>
 </table>
 
+## Example network
+
+This is the network used to show examples of each file structure. It was generated using [NN SVG](https://alexlenail.me/NN-SVG/), a tool written by [Alex Lenail](https://alexlenail.me/).
+
+<details>
+  <summary>View example network</summary>
+
+<img src="https://user-images.githubusercontent.com/61209125/211701500-bb9d618a-7392-4b61-8c3e-6a9c93091be5.png" width=500>
+
+</details>
+
 ## Text document (`.txt`)
 
 The text document was the first format to be supported by nexport (since as it was simply just a dump of the model's parameters. However, the format 
