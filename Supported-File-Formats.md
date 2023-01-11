@@ -9,13 +9,13 @@
   </tr>
   <tr>
     <th><a href="#text-document-txt">.txt</a></th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#javascript-object-notation-file-json">.json</th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#comma-separated-value-file-csv">.csv</th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#extensible-markup-language-file-xml">.xml</th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#text-document-txt">.txt</th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#javascript-object-notation-file-json">.json</th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#comma-separated-value-file-csv">.csv</th>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#extensible-markup-language-file-xml">.xml</th>
+    <th><a href="#javascript-object-notation-file-json">.json</th>
+    <th><a href="#comma-separated-value-file-csv">.csv</th>
+    <th><a href="#extensible-markup-language-file-xml">.xml</th>
+    <th><a href="#text-document-txt">.txt</th>
+    <th><a href="#javascript-object-notation-file-json">.json</th>
+    <th><a href="#comma-separated-value-file-csv">.csv</th>
+    <th><a href="#extensible-markup-language-file-xml">.xml</th>
   </tr>
   <tr>
     <td>Currently supported</td>
