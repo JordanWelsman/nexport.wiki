@@ -55,7 +55,7 @@ This function allows the user to import a PyTorch model by parsing the `.txt` fi
 
 | Output   | Data type | Description        |
 | :------: | :-------: | :----------------- |
-| `model ` | object    | Instantiated model |
+| `model`  | object    | Instantiated model |
 
 ## Utility functions
 
