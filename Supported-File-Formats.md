@@ -8,7 +8,7 @@
     <td colspan=4>Keras/TensorFlow</td>
   </tr>
   <tr>
-    <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#text-document-txt">.txt</a></th>
+    <th><a href="#text-document-txt">.txt</a></th>
     <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#javascript-object-notation-file-json">.json</th>
     <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#comma-separated-value-file-csv">.csv</th>
     <th><a href="https://github.com/JordanWelsman/nexport/wiki/Supported-File-Formats#extensible-markup-language-file-xml">.xml</th>
