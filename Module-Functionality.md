@@ -26,10 +26,12 @@ This function allows users to export an instantiated PyTorch model to `.json` fo
 | `model`            | object    |                        | Instantiated PyTorch model                                     |
 | `filename`         | string    | `model`                | Name to be used for output file                                |
 | `indent`           | integer   | `4`                    | Number of spaces to be used to indent JSON object              |
-| `verbose`          | boolean   | `1`                    | Degree of status output for model export                       |
+| `verbose`          | integer   | `1`                    | Degree of status output for model export                       |
 | `include_metadata` | boolean   | `False`                | Whether to include arguments as metadata header in output file |
 | `model_name`       | string    | `My Model`             | Name of model to be used in metadata header                    |
 | `model_author`     | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
+
+> Accepted values for `verbose`: `[0, 1, 2, 3]`
 
 #### Output
 
@@ -50,6 +52,8 @@ This function allows the user to import a PyTorch model by parsing the `.txt` fi
 | `architecture` | string    | `linear`  | Architecture used to connect model's hidden layers |
 
 > Accepted values for `framework`: `['PyTorch', 'Keras']`
+
+> Accepted values for `architecture`: `['linear']`
 
 #### Output
 
