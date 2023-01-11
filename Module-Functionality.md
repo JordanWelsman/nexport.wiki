@@ -6,16 +6,14 @@ This function allows users to export an instantiated PyTorch model to `.txt` for
 
 #### Arguments
 
-| Argument   | Data type | Description                             |
-| :--------: | :-------- | :-------------------------------------- |
-| `model`    | object    | An instantiated PyTorch model           |
-| `filename` | string    | The name to be used for the output file |
+| Argument   | Data type | Default | Description                             |
+| :--------: | :-------: | :-----: | :-------------------------------------- |
+| `model`    | object    |         | Instantiated PyTorch model              |
+| `filename` | string    | `model` | Name to be used for output file         |
 
 #### Output
 
-| Output | Data type | Description |
-| :----: | :-------- | :---------- |
-|        |           |             |
+> This function does not currently return anything, but a success boolean return is planned.
 
 ### `export_to_json()`
 
@@ -23,15 +21,19 @@ This function allows users to export an instantiated PyTorch model to `.json` fo
 
 #### Arguments
 
-| Argument | Data type | Description |
-| :------: | :-------- | :---------- |
-|          |           |             |
+| Argument           | Data type | Default                | Description                                                    |
+| :----------------: | :-------: | :--------------------: | :------------------------------------------------------------- |
+| `model`            | object    |                        | Instantiated PyTorch model                                     |
+| `filename`         | string    | `model`                | Name to be used for output file                                |
+| `indent`           | integer   | `4`                    | Number of spaces to be used to indent JSON object              |
+| `verbose`          | boolean   | `1`                    | Degree of status output for model export                       |
+| `include_metadata` | boolean   | `False`                | Whether to include arguments as metadata header in output file |
+| `model_name`       | string    | `My Model`             | Name of model to be used in metadata header                    |
+| `model_author`     | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
 
 #### Output
 
-| Output | Data type | Description |
-| :----: | :-------- | :---------- |
-|        |           |             |
+> This function does not currently return anything, but a success boolean return is planned.
 
 ## Import functions
 
@@ -41,15 +43,19 @@ This function allows the user to import a PyTorch model by parsing the `.txt` fi
 
 #### Arguments
 
-| Argument | Data type | Description |
-| :------: | :-------- | :---------- |
-|          |           |             |
+| Argument       | Data type | Default   | Description                                        |
+| :------------: | :-------: | :-------: | :------------------------------------------------- |
+| `filepath`     | string    |           | Path to file to be used for import                 |
+| `framework`    | string    | `PyTorch` | Framework used to initially instantiate model      |
+| `architecture` | string    | `linear`  | Architecture used to connect model's hidden layers |
+
+> Accepted values for `framework`: `['PyTorch', 'Keras']`
 
 #### Output
 
-| Output | Data type | Description |
-| :----: | :-------- | :---------- |
-|        |           |             |
+| Output   | Data type | Description        |
+| :------: | :-------: | :----------------- |
+| `model ` | object    | Instantiated model |
 
 ## Utility functions
 
@@ -59,12 +65,15 @@ This function exists to provide a way to calculate the number of trainable param
 
 #### Arguments
 
-| Argument | Data type | Description |
-| :------: | :-------- | :---------- |
-|          |           |             |
+| Argument     | Data type | Default | Description                                 |
+| :----------: | :-------: | :-----: | :------------------------------------------ |
+| `model`      | object    |         | Instantiated PyTorch model                  |
+| `param_type` | string    | `t`     | Types of parameters to be returned in count |
+
+> Accepted values for `param_type`: `['w', 'b', 't', 'wb', 'wt', 'bt', 'wbt']`
 
 #### Output
 
-| Output | Data type | Description |
-| :----: | :-------- | :---------- |
-|        |           |             |
+| Output   | Data type | Description                                                             |
+| :------: | :-------: | :---------------------------------------------------------------------- |
+| `params` | list      | List of parameter counts sorted by order of `param_type` argument value |
