@@ -4,9 +4,9 @@ _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit o
 
 ## Quick links
 
+- [Quick-start guide]()
 - [Latest release](Version-History#022-01082023)
 - [Version history](Version-History)
-- [Quick-start guide]()
 
 ## Functionality
 
