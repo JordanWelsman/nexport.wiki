@@ -1,4 +1,4 @@
-nexport was mostly developed privately, so it didn't have a well-documented history of feature releases until it was officially released with its license.
+`nexport` was mostly developed privately, so it didn't have a well-documented history of feature releases until it was officially released with its license.
 
 ## Table of Contents
 - [`0.0.0` (10.13.2022)](#000-10132022)
@@ -9,8 +9,8 @@ nexport was mostly developed privately, so it didn't have a well-documented hist
 - [`0.2.0` (12.23.2022)](#020-12232022)
   - [`0.2.1` (01.04.2023)](#021-01042023)
   - [`0.2.2` (01.08.2023)](#022-01082023)
-- [`0.3.0` (tbc)](#030-tbc)
-- [`0.4.0` (tbc)](#040-tbc)
+- [`0.3.0` (The Parameter Update)](#030-the-parameter-update)
+- [`0.4.0` (The TensorFlow Update)](#040-the-tensorflow-update)
 
 ## `0.0.0` (10.13.2022)
 
@@ -69,7 +69,7 @@ nexport was mostly developed privately, so it didn't have a well-documented hist
 - Privatized externally irrelevant functionality
   - Removed access :no_entry: to functions that should only be used by internal functions
 
-## `0.3.0` (tbc)
+## `0.3.0` (The Parameter Update)
 
 - Implemented trained parameter calculator
   - Usable with `nexport.calculate_params()`
@@ -79,7 +79,7 @@ nexport was mostly developed privately, so it didn't have a well-documented hist
   - Implemented neuron count function
     - Usable with `model_info = nexport.ModelInfo(model)`, `model_info.neuron_count(<layer_number>)`
 
-## `0.4.0` (tbc)
+## `0.4.0` (The Tensorflow Update)
 
 - Export function implemented
   - Keras :red_square: :point_right: `.txt`
