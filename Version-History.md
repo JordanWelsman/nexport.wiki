@@ -73,11 +73,17 @@
 
 - Implemented trained parameter calculator
   - Usable with `nexport.calculate_params()`
-- Implemented model information class
+- Implemented calculator submodule
   - Implemented layer count function
-    - Usable with `model_info = nexport.ModelInfo(model)`, `model_info.layer_count`
+    - Usable with `model_info = nexport.calcualte_layers(model)`
   - Implemented neuron count function
-    - Usable with `model_info = nexport.ModelInfo(model)`, `model_info.neuron_count(<layer_number>)`
+    - Usable with `model_info = nexport.calculate_neurons(model)`
+  - Implemented parameter calculation function
+    - Usable with `model_info = nexport.calculate_params(model)`, `model_info.neuron_count(<layer_number>)`
+- Moved example networks to separate class submodule
+  - FFNetwork (2-3-3-1)
+  - BFNetwork (28^2, 256, 128, 64, 32, 16, 8)
+  - ICARNetwork (10, [64*50], 1)
 
 ## `0.4.0` - _The TensorFlow Update_ (tbc)
 
