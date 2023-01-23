@@ -22,7 +22,7 @@ nexport.export(model=model,
 
 | Argument           | Data type | Default                | Description                                                    |
 | :----------------: | :-------: | :--------------------: | :------------------------------------------------------------- |
-| `model`            | object    |                        | Instantiated PyTorch model                                     |
+| `model`            | object    |                        | Instantiated PyTorch or TensorFlow model                       |
 | `filetype`         | string    |                        | Intended export filetype extension                             |
 | `filename`         | string    | `model`                | Name to be used for output file                                |
 | `indent`           | integer   | `4`                    | Number of spaces to be used to indent JSON object              |
