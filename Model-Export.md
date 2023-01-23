@@ -44,7 +44,7 @@ This is the degree of verbosity the function should output to when reporting the
 - `2`: Status reported when parameters have been extracted from passes model, model object has been created, and export time reported, in addition to all updates in `1`.
 - `3`: Status reported at start of layer creation and after each layer has been compiled, in addition to all updates in `2`.
 
-### include_metadata
+### `include_metadata`
 
 This is whether to include `model_name` and `model_author`, and compilation date in the header of the exported file:
 
