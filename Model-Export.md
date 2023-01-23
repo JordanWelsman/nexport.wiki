@@ -31,15 +31,35 @@ nexport.export(model=model,
 | `model_name`       | string    | `My Model`             | Name of model to be used in metadata header                    |
 | `model_author`     | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
 
-### Accepted arguments
+### `indent`
+
+This is the number of spaces each line indentation should take up. This only applies to exporting to `.json`, and `.xml`.
+
+### `verbose`
+
+This is the degree of verbosity the function should output to when reporting the export status. There are currently four levels of verbosity:
+
+- `0`: Status reporting disabled. No output to console when exporting.
+- `1`: Status reported when model has been successfully exported.
+- `2`: Status reported when parameters have been extracted from passes model, model object has been created, and export time reported, in addition to all updates in `1`.
+- `3`: Status reported at start of layer creation and after each layer has been compiled, in addition to all updates in `2`.
+
+### include_metadata
+
+This is whether to include `model_name` and `model_author`, and compilation date in the header of the exported file:
+
+- `True`: Tells the function to compile a metadata object and include it when writing the exported file.
+- `False`: Tells the function to discard any passed values for `model_name` and `model_author` and to not compile a metadata object.
+
+## Accepted arguments
 
 | Argument           | Required           | Accepted values                                 |
 | :----------------: | :----------------: | :---------------------------------------------- |
 | `model`            | :white_check_mark: | Any fully-connected PyTorch or TensorFlow model |
 | `filetype`         | :white_check_mark: | `txt`, `json`, `csv`, `xml`                     |
 | `filename`         | :x:                | Any string                                      |
-| `indent`           | :x:                | `0`, `1`, `2`, `3`                              |
-| `verbose`          | :x:                | `True`, `False`                                 |
+| `indent`           | :x:                | Any integer                                     |
+| `verbose`          | :x:                | `0`, `1`, `2`, `3`                              |
 | `include_metadata` | :x:                | `True`, `False`                                 |
 | `model_name`       | :x:                | Any string                                      |
 | `model_author`     | :x:                | Any string                                      |
@@ -51,3 +71,5 @@ nexport.export(model=model,
 ## Side-effects
 
 This function exports the passes model to a file created in the directory nexport is called from. In most cases, this is where the calling file is located. If you are using Jupyter, the file will be created where the notebook is located.
+
+This function also outputs status updates to the terminal depending on the degree of [verbosity](#verbose) passed to the function.
