@@ -3,14 +3,14 @@ Welcome to the Developer API page. Here you'll find documentation on functionali
 ## Table of contents
 
 | Generic functions (`generic.py`)          | Utility functions (`utils.py`)            | Model classes (`models.py`)     |
-| :---------------------------------------: | :---------------------------------------: | :-----------------------------: |
+| :---------------------------------------- | :---------------------------------------- | :------------------------------ |
 | [`append_extension()`](#append-extension) | [`detect_framework()`](#detect-framework) | [`BFNetwork()`](#bfnetwork)     |
 |                                           |                                           | [`FFNetwork()`](#ffnetwork)     |
 |                                           |                                           | [`ICARNetwork()`](#icarnetwork) |
 
 
 | Export functions (`*/exporting.py`)                                       | Import functions (`*/importing.py`)                            |
-| :-----------------------------------------------------------------------: | :------------------------------------------------------------: |
+| :------------------------------------------------------------------------ | :------------------------------------------------------------- |
 | [`pytorch.exporting.create_layer_object()`](#pytorch-exporting-create-layer-object) | [`pytorch.importing.import_from_file()`](#pytorch-importing-import-from-file) |
 | [`pytorch.exporting.create_model_metadata()`](#pytorch-exporting-create-model-metadata) |                                                  |
 | [`pytorch.exporting.create_model_object()`](#pytorch-exporting-create-model-object) |                                                      |
