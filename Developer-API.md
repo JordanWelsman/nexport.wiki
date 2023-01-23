@@ -1,12 +1,55 @@
-Welcome to the Developer API page. Here you'll find documentation on functionality only available to developers via downloading the source code of `nexport`. Clone or fork [this repository](https://github.com/JordanWelsman/nexport) to get started!
+Welcome to the Developer API page. Here you'll find documentation on functionality only available to developers via downloading the source code of nexport. Clone or fork [this repository](https://github.com/JordanWelsman/nexport) to get started!
 
 ## Table of contents
 
-- [How nexport works](#how-nexport-works)
+| Utility functions | Generic functions                         | Export functions | Import functions |
+| :---------------: | :---------------------------------------: | :--------------: | :--------------: |
+|                   | [`append_extension()`](#append-extension) |                  |                  |
 
 ## How nexport works
 
-> Some text
+When you call a function - we'll call these _"user functions"_ - in nexport, it'll call _"hidden functions"_ that handle data input & output for you. nexport automatically detects which deep learning framework you are using from which modules you've imported in your current Python session. It uses this information to make decisions on which _hidden functions_ to use, therefore dynamically selecting and executing code depending on environment variables. You can check which deep learning framework nexport thinks you're using by executing the following line after importing nexport:
+
+```python3
+print(nexport.__framework__)
+```
+
+When nexport calls _hidden functions_, it passes the arguments you provide when calling _user functions_ across all functions called. This wiki page endeavors to explain where and how nexport calls _hidden functions_ and which arguments are passed.
+
+## Utility functions
+
+_Utility functions_ are functions which can be called directly from nexport that don't involve exporting or importing deep neural networks. These are helper functions that can provide information about your neural networks and are useful when you need architecture information quickly. 
+
+###
+
+## Generic functions
+
+_Generic functions_ are functions which are shared by the deep learning frameworks' nexport functions. These are not usually callable by the user but are separated from the framework-specific _hidden functions_ to keep the module [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
+
+### `append_extension`
+
+This function verifies that the provided file extension is supported by nexport and appends the extension to the provided file name. The function then returns the full filename. This function removes the reliance on the user to remember to append their own file extension and eliminates the error introduced with such a reliance.
+
+#### Usage
+
+```python3
+filename = nexport.append_extension(filename="model",
+                                    extension="txt"
+)
+```
+
+#### Arguments
+
+| Argument    | Data type | Default | Description                                        |
+| :---------: | :-------: | :-----: | :------------------------------------------------- |
+| `filename`  | string    |         | Name to be used for exported file                  |
+| `extension` | string    |         | Extension of filetype to be used for exported file |
+
+#### Output
+
+| Output      | Data type | Description                        |
+| :---------: | :-------: | :--------------------------------- |
+| `filename`  | string    | File name including file extension |
 
 ## Export functions
 
