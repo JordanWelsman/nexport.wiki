@@ -4,7 +4,9 @@ _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit o
 
 ## Quick links
 
-- [Quick-start guide]()
+- [Quick-start guide](User-API#getting-started)
+- [User API](User-API)
+- [Developer API](Developer-API)
 - [Latest release](Version-History#022-01082023)
 - [Version history](Version-History)
 
@@ -12,7 +14,7 @@ _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit o
 
 ### Utilities
 
-- [`calculate_params()`](Module-Functionality#calculate_params)
-- [`export_to_file()`](Module-Functionality#export_to_file)
-- [`export_to_json()`](Module-Functionality#export_to_json)
-- [`import_from_file()`](Module-Functionality#import_from_file)
+- [`calculate_params()`](User-API#calculate_params)
+- [`export_to_file()`](Developer-API#export_to_file)
+- [`export_to_json()`](Developer-API#export_to_json)
+- [`import_from_file()`](Developer-API#import_from_file)
