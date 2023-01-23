@@ -2,8 +2,8 @@
 
 You can install nexport with pip using the following Terminal/Command Prompt command:
 
-```bash
-pip install nexport
+```shell
+$ pip install nexport
 ```
 
 Since nexport's submodule functions have been elevated, you can simply import it with the following line in your Python environment:
