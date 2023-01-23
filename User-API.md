@@ -1,3 +1,17 @@
+## Getting started
+
+You can install `nexport` with pip using the following Terminal/Command Prompt command:
+
+```bash
+pip install nexport
+```
+
+Since `nexport`'s submodule functions have been elevated, you can simply import it with the following line in your python environment:
+
+```python3
+import nexport
+```
+
 ## Export functions
 <!--
 ### `export_to_file()`
@@ -97,6 +111,22 @@ model = nexport.import_from_file(filepath="Desktop/model.txt",
 ### `calculate_params()`
 
 This function exists to provide a way to calculate the number of trainable parameters that exist in an instantiated model.
+
+<table>
+  <tr>
+    <th colspan=2>Current Support</th>
+  </tr>
+  <tr>
+    <td>PyTorch</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td>Keras/TensorFlow</td>
+    <td>No</td>
+  </tr>
+</table>
+
+#### Usage
 
 ```python3
 params = nexport.calculate_params(model=model,
