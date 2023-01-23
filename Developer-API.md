@@ -2,9 +2,21 @@ Welcome to the Developer API page. Here you'll find documentation on functionali
 
 ## Table of contents
 
-| Utility functions | Generic functions                         | Export functions | Import functions |
-| :---------------: | :---------------------------------------: | :--------------: | :--------------: |
-|                   | [`append_extension()`](#append-extension) |                  |                  |
+| Generic functions (`generic.py`)          | Utility functions (`utils.py`)            | Model classes (`models.py`)     |
+| :---------------------------------------: | :---------------------------------------: | :-----------------------------: |
+| [`append_extension()`](#append-extension) | [`detect_framework()`](#detect-framework) | [`BFNetwork()`](#bfnetwork)     |
+|                                           |                                           | [`FFNetwork()`](#ffnetwork)     |
+|                                           |                                           | [`ICARNetwork()`](#icarnetwork) |
+
+
+| Export functions (`*/exporting.py`)                                       | Import functions (`*/importing.py`)                            |
+| :-----------------------------------------------------------------------: | :------------------------------------------------------------: |
+| [`pytorch.exporting.create_layer_object()`](#pytorch-exporting-create-layer-object) | [`pytorch.importing.import_from_file()`](#pytorch-importing-import-from-file) |
+| [`pytorch.exporting.create_model_metadata()`](#pytorch-exporting-create-model-metadata) |                                                  |
+| [`pytorch.exporting.create_model_object()`](#pytorch-exporting-create-model-object) |                                                      |
+| [`pytorch.exporting.create_parameter_arrays()`](#pytorch-exporting-create-parameter-arrays) |                                              |
+| [`pytorch.exporting.export_to_file()`](#pytorch-exporting-export-to-file) |                                                                |
+| [`pytorch.exporting.export_to_json()`](#pytorch-exporting-export-to-json) |                                                                |
 
 ## How nexport works
 
@@ -21,6 +33,10 @@ When nexport calls _hidden functions_, it passes the arguments you provide when 
 _Utility functions_ are functions which can be called directly from nexport that don't involve exporting or importing deep neural networks. These are helper functions that can provide information about your neural networks and are useful when you need architecture information quickly. 
 
 ###
+
+## Calculators
+
+
 
 ## Generic functions
 
