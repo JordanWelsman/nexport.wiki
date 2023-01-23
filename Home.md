@@ -4,7 +4,7 @@ _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit o
 
 ## Quick links
 
-- [Quick-start guide](User-API#getting-started)
+- [Quick-start guide](User-Documentation#getting-started)
 - [User Documentation](User-Documentation)
 - [Developer Documentation](Developer-Documentation)
 - [Latest release](Version-History#022-01082023)
