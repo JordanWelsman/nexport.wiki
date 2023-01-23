@@ -5,16 +5,28 @@ _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit o
 ## Quick links
 
 - [Quick-start guide](User-API#getting-started)
-- [User API](User-API)
-- [Developer API](Developer-API)
+- [User Documentation](User-Docs)
+- [Developer Documentation](Developer-Docs)
 - [Latest release](Version-History#022-01082023)
-- [Version history](Version-History)
+- [Version History](Version-History)
 
 ## Functionality
 
 ### Utilities
 
 - [`calculate_params()`](User-API#calculate_params)
-- [`export_to_file()`](Developer-API#export_to_file)
-- [`export_to_json()`](Developer-API#export_to_json)
-- [`import_from_file()`](Developer-API#import_from_file)
+
+### Calculators
+
+- [`calculate_layers()`](User-API#calculate-layers)
+- [`calculate_neurons()`](User-API#calculate-neurons)
+- [`calculate_params()`](User-API#calculate-params)
+
+### Model exporting
+- [`export()`](User-API#export)
+- [`export_to_file()`](Developer-API#export-to-file)
+- [`export_to_json()`](Developer-API#export-to-json)
+
+### Model importing
+
+- [`import_from_file()`](Developer-API#import-from-file)
