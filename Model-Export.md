@@ -31,10 +31,23 @@ nexport.export(model=model,
 | `model_name`       | string    | `My Model`             | Name of model to be used in metadata header                    |
 | `model_author`     | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
 
+### Accepted arguments
+
+| Argument           | Required           | Accepted values                                 |
+| :----------------: | :----------------: | :---------------------------------------------- |
+| `model`            | :white_check_mark: | Any fully-connected PyTorch or TensorFlow model |
+| `filetype`         | :white_check_mark: | `txt`, `json`, `csv`, `xml`                     |
+| `filename`         | :x:                | Any string                                      |
+| `indent`           | :x:                | `0`, `1`, `2`, `3`                              |
+| `verbose`          | :x:                | `True`, `False`                                 |
+| `include_metadata` | :x:                | `True`, `False`                                 |
+| `model_name`       | :x:                | Any string                                      |
+| `model_author`     | :x:                | Any string                                      |
+
 ## Returns
 
 > This function does not currently return anything, but a success boolean return is planned.
 
 ## Side-effects
 
-This function creates a file in the same directory as nexport is called from. In most cases, this is where the calling file is located. If you are using Jupyter, the file will be created where the notebook is located.
+This function exports the passes model to a file created in the directory nexport is called from. In most cases, this is where the calling file is located. If you are using Jupyter, the file will be created where the notebook is located.
