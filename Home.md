@@ -1,5 +1,7 @@
 Welcome to the `nexport` wiki!
 
+**nexport** is a neural network export package which enables users of deep learning frameworks to easily export their trained neural networks to various filetypes.
+
 _Please contact [Jordan](mailto:welsman@lbl.gov) if you'd like to make an edit or contribution to this project._
 
 ## Quick links
