@@ -24,7 +24,7 @@ nexport.export(model=model,
 | :----------------: | :-------: | :--------------------: | :------------------------------------------------------------- |
 | `model`            | object    |                        | Instantiated PyTorch or TensorFlow model                       |
 | `filetype`         | string    |                        | Intended export filetype extension                             |
-| `filename`         | string    | `model`                | Name to be used for output file                                |
+| `filename`         | string    | `model`                | Name to be used for output file, excluding extension           |
 | `indent`           | integer   | `4`                    | Number of spaces to be used to indent JSON object              |
 | `verbose`          | integer   | `1`                    | Degree of status output for model export                       |
 | `include_metadata` | boolean   | `False`                | Whether to include arguments as metadata header in output file |
@@ -33,7 +33,7 @@ nexport.export(model=model,
 
 ### `indent`
 
-This is the number of spaces each line indentation should take up. This only applies to exporting to `.json`, and `.xml`.
+This is the number of spaces each line indentation should take up. This only applies to exporting to `.json`, and `.xml`. Other filetypes will ignore this parameter.
 
 ### `verbose`
 
@@ -72,4 +72,4 @@ This is whether to include `model_name` and `model_author`, and compilation date
 
 This function exports the passes model to a file created in the directory nexport is called from. In most cases, this is where the calling file is located. If you are using Jupyter, the file will be created where the notebook is located.
 
-This function also outputs status updates to the terminal depending on the degree of [verbosity](#verbose) passed to the function.
+This function also outputs status updates to the terminal depending on the degree of [verbosity](#verbose) passed.
