@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/61209125/216191829-5ab9f504-47a7-4a21-92eb-011deb4bdf31.svg" width=100%>
+
 Welcome to the `nexport` wiki!
 
 **nexport** is a neural network export package which enables users of deep learning frameworks to easily export their trained neural networks to various filetypes.
