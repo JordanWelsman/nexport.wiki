@@ -4,6 +4,6 @@
 - [User Docs](User-Documentation)
   - [Exporting models](Model-Export)
   - [Importing models](Model-Import)
-  - [Calculators](User-Documentation#calculators)
+  - [Calculators](Calculators)
   - [Utilities](User-Documentation#utility-functions)
 - [Developer Docs](Developer-Documentation)
