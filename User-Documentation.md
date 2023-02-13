@@ -14,48 +14,70 @@ import nexport
 
 ## Export functions
 
-## Import functions
+### `nexport.export()`
 
-## Utility functions
-
-### `calculate_params()`
-
-This function exists to provide a way to calculate the number of trainable parameters that exist in an instantiated model.
-
-<table>
-  <tr>
-    <th colspan=2>Current Support</th>
-  </tr>
-  <tr>
-    <td>PyTorch</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td>Keras/TensorFlow</td>
-    <td>No</td>
-  </tr>
-</table>
+This function is used to export a network object to a specified file format.
 
 #### Usage
 
 ```python3
-params = nexport.calculate_params(model=model,
-                                  param_type="wb",
-                                  architecture="linear"
+nexport.export(model=model,
+               filetype="json"
+               filename="model",
+               indent=4,
+               verbose=1,
+               include_metadata=True,
+               model_name="Example Model",
+               model_author="Jordan Welsman",
+               uses_skip_connections=False
 )
 ```
 
-#### Arguments
+## Import functions
 
-| Argument     | Data type | Default | Description                                 |
-| :----------: | :-------: | :-----: | :------------------------------------------ |
-| `model`      | object    |         | Instantiated PyTorch model                  |
-| `param_type` | string    | `t`     | Types of parameters to be returned in count |
+### `nexport.nimport()`
 
-> Accepted values for `param_type`: `['w', 'b', 't', 'wb', 'wt', 'bt', 'wbt']`
+This function is used to build a model object from a specified file.
 
-#### Output
+#### Usage
 
-| Output   | Data type | Description                                                             |
-| :------: | :-------: | :---------------------------------------------------------------------- |
-| `params` | list      | List of parameter counts sorted by order of `param_type` argument value |
+```python3
+model = nexport.nimport(filepath="model.json",
+                        verbose=1
+)
+```
+
+## Calculator functions
+
+### `calculate_layers()`
+
+This function is used to count the number of layers in a passed model object.
+
+#### Usage
+
+```python3
+num_layers = nexport.calculate_layers(model=model,
+                                      include_io=True)
+```
+
+### `calculate_neurons()`
+
+This function is used to count the number of neurons in a passed model object.
+
+#### Usage
+
+```python3
+num_neurons = nexport.calculate_neurons(model=model,
+                                        include_io=True)
+```
+
+### `calculate_params()`
+
+This function is used to calculate the number of trainable parameters in a passed model object.
+
+#### Usage
+
+```python3
+num_params = nexport.calculate_params(model=model,
+                                      param_types="wbt"
+```
