@@ -57,7 +57,8 @@ This function is used to count the number of layers in a passed model object.
 
 ```python3
 num_layers = nexport.calculate_layers(model=model,
-                                      include_io=True)
+                                      include_io=True
+)
 ```
 
 ### `calculate_neurons()`
@@ -68,7 +69,8 @@ This function is used to count the number of neurons in a passed model object.
 
 ```python3
 num_neurons = nexport.calculate_neurons(model=model,
-                                        include_io=True)
+                                        include_io=True
+)
 ```
 
 ### `calculate_params()`
@@ -80,4 +82,5 @@ This function is used to calculate the number of trainable parameters in a passe
 ```python3
 num_params = nexport.calculate_params(model=model,
                                       param_types="wbt"
+)
 ```
