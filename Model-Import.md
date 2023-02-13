@@ -1,16 +1,7 @@
-# `nexport.<function_name>()`
+# `nexport.nimport(filepath="model.json",
+                   verbose=1)`
 
 This function allows users to import a model saved with `nexport.export()` by simply pointing to a file. It returns a fully rebuilt model object at assignment.
-
-## Function naming candidates:
-
-- `build()`
-- `compile()`
-- `compose()`
-- `construct()`
-- `create()`
-- `instantiate()`
-- `make()`
 
 ## Usage
 
@@ -51,7 +42,7 @@ This is the degree of verbosity the function should output to when reporting the
 
 ## Returns
 
-This function reterns a fully-constructed dense neural network, and as such, should be called under assignment to an object, like in [this example](#usage).
+This function returns a fully-constructed dense neural network, and as such, should be called under assignment to an object, like in [this example](#usage).
 
 ## Side-effects
 
