@@ -1,5 +1,4 @@
-# `nexport.nimport(filepath="model.json",
-                   verbose=1)`
+# `nexport.nimport()`
 
 This function allows users to import a model saved with `nexport.export()` by simply pointing to a file. It returns a fully rebuilt model object at assignment.
 
@@ -8,8 +7,8 @@ This function allows users to import a model saved with `nexport.export()` by si
 ```python3
 import nexport
 
-model = nexport.<function_name>(filepath="model.json",
-                                verbose=1
+model = nexport.nimport(filepath="model.json",
+                   verbose=1
 )
 ```
 
