@@ -30,7 +30,7 @@ nexport.export(model=model,
 | `verbose`               | integer   | `1`                    | Degree of status output for model export                       |
 | `include_metadata`      | boolean   | `False`                | Whether to include arguments as metadata header in output file |
 | `model_name`            | string    | `My Model`             | Name of model to be used in metadata header                    |
-| `model_author`          | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
+| `model_author`          | string    | `None`                 | Name of author of model to be used in metadata header          |
 | `uses_skip_connections` | boolean   | `False`                | Whether the model uses skip connections                        |
 
 ### `indent`
