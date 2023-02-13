@@ -14,22 +14,24 @@ nexport.export(model=model,
                verbose=1,
                include_metadata=True,
                model_name="Example Model",
-               model_author="Jordan Welsman"
+               model_author="Jordan Welsman",
+               uses_skip_connections=False
 )
 ```
 
 ## Arguments
 
-| Argument           | Data type | Default                | Description                                                    |
-| :----------------: | :-------: | :--------------------: | :------------------------------------------------------------- |
-| `model`            | object    |                        | Instantiated PyTorch or TensorFlow model                       |
-| `filetype`         | string    |                        | Intended export filetype extension                             |
-| `filename`         | string    | `model`                | Name to be used for output file, excluding extension           |
-| `indent`           | integer   | `4`                    | Number of spaces to be used to indent JSON object              |
-| `verbose`          | integer   | `1`                    | Degree of status output for model export                       |
-| `include_metadata` | boolean   | `False`                | Whether to include arguments as metadata header in output file |
-| `model_name`       | string    | `My Model`             | Name of model to be used in metadata header                    |
-| `model_author`     | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
+| Argument                | Data type | Default                | Description                                                    |
+| :---------------------: | :-------: | :--------------------: | :------------------------------------------------------------- |
+| `model`                 | object    |                        | Instantiated PyTorch or TensorFlow model                       |
+| `filetype`              | string    |                        | Intended export filetype extension                             |
+| `filename`              | string    | `model`                | Name to be used for output file, excluding extension           |
+| `indent`                | integer   | `4`                    | Number of spaces to be used to indent JSON object              |
+| `verbose`               | integer   | `1`                    | Degree of status output for model export                       |
+| `include_metadata`      | boolean   | `False`                | Whether to include arguments as metadata header in output file |
+| `model_name`            | string    | `My Model`             | Name of model to be used in metadata header                    |
+| `model_author`          | string    | Name of logged-in user | Name of author of model to be used in metadata header          |
+| `uses_skip_connections` | boolean   | `False`                | Whether the model uses skip connections                        |
 
 ### `indent`
 
@@ -46,23 +48,24 @@ This is the degree of verbosity the function should output to when reporting the
 
 ### `include_metadata`
 
-This is whether to include `model_name` and `model_author`, and compilation date in the header of the exported file:
+This is whether to include `model_name`, `model_author`, `uses_skip_connections` and the compilation date in the header of the exported file:
 
 - `True`: Tells the function to compile a metadata object and include it when writing the exported file.
 - `False`: Tells the function to discard any passed values for `model_name` and `model_author` and to not compile a metadata object.
 
 ## Accepted arguments
 
-| Argument           | Required           | Accepted values                                 |
-| :----------------: | :----------------: | :---------------------------------------------- |
-| `model`            | :white_check_mark: | Any fully-connected PyTorch or TensorFlow model |
-| `filetype`         | :white_check_mark: | `txt`, `json`, `csv`, `xml`                     |
-| `filename`         | :x:                | Any string                                      |
-| `indent`           | :x:                | Any integer                                     |
-| `verbose`          | :x:                | `0`, `1`, `2`, `3`                              |
-| `include_metadata` | :x:                | `True`, `False`                                 |
-| `model_name`       | :x:                | Any string                                      |
-| `model_author`     | :x:                | Any string                                      |
+| Argument                | Required           | Accepted values                                 |
+| :---------------------: | :----------------: | :---------------------------------------------- |
+| `model`                 | :white_check_mark: | Any fully-connected PyTorch or TensorFlow model |
+| `filetype`              | :white_check_mark: | `txt`, `json`, `csv`, `xml`                     |
+| `filename`              | :x:                | Any string                                      |
+| `indent`                | :x:                | Any integer                                     |
+| `verbose`               | :x:                | `0`, `1`, `2`, `3`                              |
+| `include_metadata`      | :x:                | `True`, `False`                                 |
+| `model_name`            | :x:                | Any string                                      |
+| `model_author`          | :x:                | Any string                                      |
+| `uses_skip_connections` | :x:                | `True`, `False`                                 |
 
 ## Returns
 
