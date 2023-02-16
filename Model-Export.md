@@ -15,6 +15,7 @@ nexport.export(model=model,
                include_metadata=True,
                model_name="Example Model",
                model_author="Jordan Welsman",
+               activation_function="sigmoid",
                uses_skip_connections=False
 )
 ```
@@ -31,6 +32,7 @@ nexport.export(model=model,
 | `include_metadata`      | boolean   | `False`                | Whether to include arguments as metadata header in output file |
 | `model_name`            | string    | `My Model`             | Name of model to be used in metadata header                    |
 | `model_author`          | string    | `None`                 | Name of author of model to be used in metadata header          |
+| `activation_function`   | string    | `None`                 | Activation function reference to be used in metadata header    |
 | `uses_skip_connections` | boolean   | `False`                | Whether the model uses skip connections                        |
 
 ### `indent`
@@ -65,6 +67,7 @@ This is whether to include `model_name`, `model_author`, `uses_skip_connections`
 | `include_metadata`      | :x:                | `True`, `False`                                 |
 | `model_name`            | :x:                | Any string                                      |
 | `model_author`          | :x:                | Any string                                      |
+| `activation_function`   | :x:                | Any string                                      |
 | `uses_skip_connections` | :x:                | `True`, `False`                                 |
 
 ## Returns
