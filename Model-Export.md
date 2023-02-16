@@ -72,10 +72,11 @@ This is whether to include `model_name`, `model_author`, `activation_function`, 
 
 ## Returns
 
+> **Note**
 > This function does not currently return anything, but a success boolean return is planned.
 
 ## Side-effects
 
-This function exports the passes model to a file created in the directory nexport is called from. In most cases, this is where the calling file is located. If you are using Jupyter, the file will be created where the notebook is located.
+This function exports the passed model to a file created in the directory nexport is called from. In most cases, this is where the calling file is located. If you are using Jupyter, the file will be created where the notebook is located.
 
 This function also outputs status updates to the terminal depending on the degree of [verbosity](#verbose) passed.
