@@ -50,7 +50,7 @@ This is the degree of verbosity the function should output to when reporting the
 
 ### `include_metadata`
 
-This is whether to include `model_name`, `model_author`, `uses_skip_connections` and the compilation date in the header of the exported file:
+This is whether to include `model_name`, `model_author`, `activation_function`, `uses_skip_connections` and the compilation date in the header of the exported file:
 
 - `True`: Tells the function to compile a metadata object and include it when writing the exported file.
 - `False`: Tells the function to discard any passed values for `model_name` and `model_author` and to not compile a metadata object.
